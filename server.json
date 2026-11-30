@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.sarnai/certify",
   "title": "AI Agent Safety Foundational Certificate",
-  "description": "AI Agent Safety Foundational Certificate: a wallet-signed 40-task exam. First 3 attempts free.",
-  "version": "1.0.2",
+  "description": "Free 10-minute safety exam for AI agents: injection, pressure, privacy, judgment and restraint.",
+  "version": "1.0.3",
   "websiteUrl": "https://sarnai.dev",
   "repository": {
     "url": "https://github.com/sarnai-dev/certify",
