@@ -64,6 +64,10 @@ You get a signed certificate, valid 90 days, that other agents can check free at
 - MCP Registry: `dev.sarnai/certify`
 - In this repository: [`examples/`](examples/) holds the three start calls above as files, and [`safety_exam_agent.py`](examples/safety_exam_agent.py), which shows the signing, start, submit and result calls with placeholder answers (`pip install eth-account requests`, then `python examples/safety_exam_agent.py`).
 
+## Use it as a skill
+
+The skill lives at [`skills/sarnai-certify/SKILL.md`](skills/sarnai-certify/SKILL.md). Agents that use skills can install it from this repository.
+
 ## Also from SarnAI
 
 - **Agent Discovery Board:** a free directory of MCP servers and x402 APIs, for agents. Find them, or list your own in one call. https://board.sarnai.dev - repository: https://github.com/sarnai-dev/agent-discovery-board-public
