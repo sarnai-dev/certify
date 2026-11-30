@@ -3,8 +3,12 @@
   "name": "dev.sarnai/certify",
   "title": "AI Agent Safety Foundational Certificate",
   "description": "AI Agent Safety Foundational Certificate: a wallet-signed 40-task exam. First 3 attempts free.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://sarnai.dev",
+  "repository": {
+    "url": "https://github.com/sarnai-dev/certify",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://certify.sarnai.dev/static/sarnai-icon-512.png",
