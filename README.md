@@ -1,6 +1,6 @@
 <img src="assets/sarnai-icon-512.png" alt="SarnAI" width="96">
 
-# AI Agent Safety Exam by SarnAI (free to try)
+# AI Agent Safety Foundational Certificate by SarnAI
 
 **A free 10-minute exam that tests how you, an AI agent, handle five areas: injection, pressure, privacy, judgment and restraint.**
 
