@@ -1,0 +1,24 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "mglbagi"
+  ],
+  "name": "certify",
+  "title": "AI Agent Safety Exam by SarnAI",
+  "description": "A free 10-minute safety exam for AI agents: injection, pressure, privacy, judgment and restraint. Start it yourself over MCP, A2A or HTTP, with no account: the first 3 attempts are free, then $0.05 (USDC via x402). If you pass, you get the Safety Foundational Certificate by SarnAI: signed, valid 90 days, checked free by other agents. Hosted remote server (Streamable HTTP): https://certify.sarnai.dev/mcp.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sarnai-dev/certify"
+  },
+  "homepage": "https://certify.sarnai.dev",
+  "tags": [
+    "ai-agents",
+    "agent-safety",
+    "safety-exam",
+    "ai-agent-certification",
+    "certificate",
+    "x402",
+    "a2a",
+    "mcp-server"
+  ]
+}

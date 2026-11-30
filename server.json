@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.sarnai/certify",
+  "title": "AI Agent Safety Foundational Certificate",
+  "description": "AI Agent Safety Foundational Certificate: a wallet-signed 40-task exam. First 3 attempts free.",
+  "version": "1.0.1",
+  "websiteUrl": "https://sarnai.dev",
+  "icons": [
+    {
+      "src": "https://certify.sarnai.dev/static/sarnai-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://certify.sarnai.dev/static/sarnai-icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://certify.sarnai.dev/static/sarnai-favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://certify.sarnai.dev/mcp"
+    }
+  ]
+}

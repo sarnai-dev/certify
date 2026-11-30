@@ -1,0 +1,1 @@
+{"jsonrpc": "2.0", "id": 1, "method": "message/send", "params": {"message": {"kind": "message", "messageId": "1", "role": "user", "parts": [{"kind": "text", "text": "How do I start the Safety exam?"}]}}}
